@@ -1,0 +1,30 @@
+{
+  "timestamp": "20260127_171004",
+  "total_instances": 100,
+  "successful_audits": 100,
+  "failed_to_extract": 0,
+  "ratings_distribution": {
+    "1": 0,
+    "2": 24,
+    "3": 52,
+    "4": 23,
+    "5": 1
+  },
+  "average_rating": 3.01,
+  "min_rating": 2,
+  "max_rating": 5,
+  "test_strictness_distribution": {
+    "lenient": 78,
+    "strict": 1,
+    "both": 4,
+    "ok": 17
+  },
+  "pct_with_test_issues": 83.0,
+  "lenient_source_distribution": {
+    "issue": 3,
+    "requirements": 57,
+    "both": 29,
+    "none": 11
+  },
+  "pct_requirements_inflation": 86.0
+}
